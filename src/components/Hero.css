@@ -1,0 +1,48 @@
+.hero-section {
+  padding: 60px;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+.hero-title {
+  width: 900px;
+  font-weight: 700;
+  font-size: 60px;
+  text-transform: uppercase;
+  color: #0567fa;
+  line-height: 70px;
+  margin-bottom: 40px;
+  margin-left: 60px;
+}
+.card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.hero-card {
+  background-color: #f0f0f0;
+  border-radius: 16px;
+  width: 210px;
+  height: 460px;
+}
+.big-card {
+  height: 430px;
+  width: 620px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+}
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #333;
+}
+.arrow {
+  font-size: 18px;
+  color: #0066ff;
+  font-weight: bold;
+  cursor: pointer;
+}

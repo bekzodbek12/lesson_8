@@ -1,0 +1,103 @@
+.product-gallery {
+  padding: 40px 60px;
+}
+.gallery-title {
+  width: 880px;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 70px;
+  text-transform: uppercase;
+  color: #0565f6;
+  margin-bottom: 40px;
+  margin-left: 60px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 440px);
+  justify-content: center;
+  gap: 20px;
+}
+
+.gallery-card {
+  width: 440px;
+  height: 508px;
+  background-color: #f5f5f5;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(27, 3, 240, 0.1);
+}
+.card-image {
+  flex: 1;
+  background-color: #ddd;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.card-footer {
+  padding: 15px 20px;
+  background-color: white;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-footer p {
+  width: 260px;
+  margin: 0;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #666666;
+  text-transform: uppercase;
+  border-left: 1px solid #d9d9d9;
+  padding-left: 20px;
+  margin-left: -20px;
+}
+.indicators {
+  display: flex;
+  gap: 6px;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.green {
+  background-color: #00c853;
+}
+.purple {
+  background-color: #8e24aa;
+}
+.blue {
+  background-color: #2962ff;
+}
+.gallery-button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+.gallery-button {
+  height: 52px;
+  width: 1500px;
+  border-radius: 16px;
+  background-color: transparent;
+  text-align: center;
+  color: #666666;
+  border: 1px solid #cccccc;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-bottom: 60px;
+}
+.gallery-button:hover {
+  background-color: #0453c8;
+  color: #fff;
+}

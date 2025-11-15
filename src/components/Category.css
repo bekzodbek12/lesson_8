@@ -1,0 +1,75 @@
+.category-section {
+  padding: 40px 60px;
+}
+.category-title {
+  width: 990px;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 72px;
+  text-transform: uppercase;
+  color: #0567fa;
+  margin-bottom: 40px;
+  margin-left: 60px;
+}
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 440px);
+  gap: 30px;
+  justify-content: center;
+}
+.category-card {
+  width: 400px;
+  height: 520px;
+  background-color: #f4f4f4;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  cursor: pointer;
+}
+.card-footer {
+  padding: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-footer span {
+  font-size: 20px;
+  font-weight: 600;
+}
+.card-footer.active {
+  background-color: #2b6dd1;
+  color: #ffffff;
+}
+.arrow {
+  font-size: 20px;
+}
+.circle-card {
+  background-color: #0567fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.circle-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.circle-button {
+  width: 80px;
+  height: 80px;
+  background-color: white;
+  color: #0567fa;
+  font-size: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.circle-label {
+  color: white;
+  font-size: 20px;
+  margin-top: 10px;
+}
